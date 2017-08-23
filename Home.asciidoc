@@ -10,6 +10,31 @@ This wrapper will allow to connect to Bittrex API (version 2.0)
 $ go get github.com/thebotguys/golang-bittrex-api
 ----
 
+== Calling API
+For public API is simple:
+[source, go]
+----
+result, err := bittrex.APIFuncDesired(parameters)
+if err != nil {
+    // Handle error
+}
+// For example
+marketSummaries, err := bittrex.GetMarketSummaries("BTC-ETH")
+if err != nil {
+    fmt.Println("ERROR OCCURRED: ", err)
+}
+----
+Check out the tests for an example of usage, but almost everytime will be as simple as the code above.
+
+You are strongly advised to check if the API is online at the start of your program, just copy paste the following code:
+[source, go]
+----
+err := bittrex.IsAPIAlive()
+if err != nil {
+    fmt.Println("CANNOT REACH BITTREX API SERVERS: ", err)
+}
+----
+
 == Roadmap
 
 . Public API
