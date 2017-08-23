@@ -46,7 +46,8 @@ if err != nil {
     // Something has gone wrong, Servers are not reachable.
     return // or return err, it depends if you need the error.
 }
-fmt.Printf("BTC PRICE AT TIMESTAMP %s = %f.2 USD\n", BTCPrice.Timestamp, BTCPrice.USDValue)
+fmt.Printf("BTC PRICE AT TIMESTAMP %s = %f.2 USD\n", 
+    BTCPrice.Timestamp, BTCPrice.USDValue)
 ----
 
 ====== BTCPrice implementation
@@ -73,7 +74,8 @@ if err != nil {
 for _, summary := range summaries {
     fmt.Println("SUMMARY: ", summary) // Print summary data, DON'T DO THIS  
                                       // until a String() method is implemented
-                                      // for this type from devs.for this type from devs.
+                                      // for this type from devs.for this type 
+                                      // from devs.
 }
 ----
 ====== MarketSummary implementation
@@ -111,7 +113,8 @@ if err != nil {
 }
 fmt.Println("SUMMARY: ", summary) // Print summary data, DON'T DO THIS  
                                   // until a String() method is implemented
-                                  // for this type from devs.for this type from devs.
+                                  // for this type from devs.for this type 
+                                  // from devs.
 ----
 
 [[GetMarkets]]
