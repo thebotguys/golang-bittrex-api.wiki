@@ -13,7 +13,6 @@
 ** link:./Public-API#GetMarket[*GetMarket()*]
 ** link:./Public-API#GetTicks[*GetTicks()*]
 ** link:./Public-API#GetLatestTick[*GetLatestTick()*]
-** link:asd[*Get()*]
 
 * *Private API*
 
