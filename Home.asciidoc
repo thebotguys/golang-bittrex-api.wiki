@@ -10,7 +10,7 @@ This wrapper will allow to connect to Bittrex API (version 2.0)
 $ go get github.com/thebotguys/golang-bittrex-api
 ----
 
-== Calling API
+== Calling the API functions
 For public API is simple:
 [source, go]
 ----
