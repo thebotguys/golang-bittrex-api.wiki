@@ -71,7 +71,9 @@ if err != nil {
     return // or return err, it depends if you need the error.
 }
 for _, summary := range summaries {
-    fmt.Println("SUMMARY: ", summary) // Print summary data, DON'T DO THIS until a String() method is implemented for this type from devs.
+    fmt.Println("SUMMARY: ", summary) // Print summary data, DON'T DO THIS  
+                                      // until a String() method is implemented
+                                      // for this type from devs.for this type from devs.
 }
 ----
 ====== MarketSummary implementation
@@ -107,7 +109,9 @@ if err != nil {
     // Something has gone wrong, Servers are not reachable.
     return // or return err, it depends if you need the error.
 }
-fmt.Println("SUMMARY: ", summary) // Print summary data, DON'T DO THIS until a String() method is implemented for this type from devs.
+fmt.Println("SUMMARY: ", summary) // Print summary data, DON'T DO THIS  
+                                  // until a String() method is implemented
+                                  // for this type from devs.for this type from devs.
 ----
 
 [[GetMarkets]]
@@ -124,7 +128,9 @@ if err != nil {
     return // or return err, it depends if you need the error.
 }
 for _, market := range markets {
-    fmt.Println("SUMMARY: ", market) // Print market data, DON'T DO THIS until a String() method is implemented for this type from devs.
+    fmt.Println("SUMMARY: ", market) // Print market data, DON'T DO THIS 
+                                     // until a String() method is implemented
+                                     // for this type from devs.
 }
 ----
 
