@@ -57,5 +57,91 @@ type BTCPrice struct {
     Timestamp time.Time
 }
 ----
+[[GetMarketSummaries]]
+== GetMarketSummaries
+Gets the full summaries from all markets.
+[source, go]
+----
+func GetMarketSummaries() ([]MarketSummary, error)
 
-== GetASd
+// Example
+summaries, err := bittrex.GetMarketSummaries()
+if err != nil {
+    // Something has gone wrong, Servers are not reachable.
+    return // or return err, it depends if you need the error.
+}
+for _, summary := range summaries {
+    fmt.Println("SUMMARY: ", summary) // Print summary data, DON'T DO THIS until a String() method is implemented for this type from devs.
+}
+----
+====== MarketSummary implementation
+[source, go]
+----
+type MarketSummary struct {
+	MarketName     string  
+	High           float64 
+	Low            float64 
+	Last           float64 
+	Bid            float64 
+	Ask            float64 
+	Volume         float64 
+	BaseVolume     float64 currency.
+	Timestamp      string  
+	OpenBuyOrders  uint64  
+	OpenSellOrders uint64  
+	PrevDay        float64 
+	Created        string  
+}
+----
+
+[[GetMarketSummary]]
+== GetMarketSummary
+Gets the summary data from a specified market.
+[source, go]
+----
+func GetMarketSummary() (*MarketSummary, error)
+
+// Example
+summary, err := bittrex.GetMarketSummary("BTC-ETH")
+if err != nil {
+    // Something has gone wrong, Servers are not reachable.
+    return // or return err, it depends if you need the error.
+}
+fmt.Println("SUMMARY: ", summary) // Print summary data, DON'T DO THIS until a String() method is implemented for this type from devs.
+----
+
+[[GetMarkets]]
+== GetMarkets
+Returns the full data of all markets.
+[source, go]
+----
+func GetMarkets() ([]Market, error)
+
+// Example
+markets, err := bittrex.GetMarkets()
+if err != nil {
+    // Something has gone wrong, Servers are not reachable.
+    return // or return err, it depends if you need the error.
+}
+for _, market := range markets {
+    fmt.Println("SUMMARY: ", market) // Print market data, DON'T DO THIS until a String() method is implemented for this type from devs.
+}
+----
+
+====== Market implementation
+[source, go]
+----
+type Market struct {
+	BaseCurrency       string
+	BaseCurrencyLong   string
+	MarketCurrency     string
+	MarketCurrencyLong string
+	MarketName         string
+	MinTradeSize       float64
+	IsActive           bool
+	Created            string
+	Notice             string
+	IsSponsored        bool  
+	LogoURL            string
+}
+----
