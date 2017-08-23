@@ -16,6 +16,9 @@
 
 * *Private API*
 
+* *Socket API*
+** link:./Socket-API[*Draft of endpoints*]
+
 ** link:asd[*GetTODO()*]
 
 * link:./Adding-Options-to-API-Calls[*Adding Options to your API Calls*]
