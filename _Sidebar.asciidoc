@@ -4,7 +4,7 @@
 
 * *Public API*
 
-** link:asd[*IsAPIAlive()*]
+** link:./Public-API#IsAPIAlive[*IsAPIAlive()*]
 ** link:asd[*GetServerAPIVersion()*]
 ** link:asd[*GetBTCPrice()*]
 ** link:asd[*GetMarketSummaries()*]
