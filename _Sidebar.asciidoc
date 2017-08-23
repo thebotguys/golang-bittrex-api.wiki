@@ -1,1 +1,10 @@
 You can search in detail by clicking on the desired section, choosing from the ones above.
+
+* Home
+* Bittrex API Reference (Unofficial)
+* Public API
+** link:asd[IsAPIAlive()]
+** link:asd[GetServerAPIVersion()]
+** link:asd[GetBTCPrice()]
+* Private API
+* Adding Options to your API Calls
