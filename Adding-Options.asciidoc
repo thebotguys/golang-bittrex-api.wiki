@@ -1,0 +1,35 @@
+= Adding Options to the requests
+The Bot Guy <thebotguy@usa.com>
+
+Let's start by defining the Options type:
+[source, go]
+----
+type Options struct {
+    ConnTimeout time.Duration
+}
+----
+
+Where:
+
+|====
+| `ConnTimeout` | The timeout for the connection before it expires if it does not receive a response from Bittrex servers
+|====
+
+====== NOT IMPLEMENTED YET
+You can add `Options` to calls by using special _WithOpts_ functions. Let's take `GetMarketSummary` as an example:
+[source, go]
+----
+// Instead of
+summaries, err := bittrex.GetMarketSummary("BTC-ETH")
+if err != nil {
+    // Handle error
+}
+// Use 
+summaries, err := bittrex.GetMarketSummaryWithOpts("BTC-ETH", &bittrex.Options{
+    // Add options, like
+    ConnTimeout: time.Second * 30,
+})
+if err != nil {
+    // Handle error
+}
+----
