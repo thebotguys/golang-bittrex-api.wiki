@@ -17,6 +17,6 @@
 
 * *Private API*
 
-* link:asd[*GetTODO()*]
+** link:asd[*GetTODO()*]
 
 * link:./Adding-Options-to-API-Calls[*Adding Options to your API Calls*]
