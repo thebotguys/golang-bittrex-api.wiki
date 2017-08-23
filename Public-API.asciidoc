@@ -89,7 +89,7 @@ type MarketSummary struct {
 	Bid            float64 
 	Ask            float64 
 	Volume         float64 
-	BaseVolume     float64 currency.
+	BaseVolume     float64
 	Timestamp      string  
 	OpenBuyOrders  uint64  
 	OpenSellOrders uint64  
