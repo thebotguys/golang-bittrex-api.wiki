@@ -5,14 +5,14 @@
 * *Public API*
 
 ** link:./Public-API#IsAPIAlive[*IsAPIAlive()*]
-** link:asd[*GetServerAPIVersion()*]
-** link:asd[*GetBTCPrice()*]
-** link:asd[*GetMarketSummaries()*]
-** link:asd[*GetMarketSummary()*]
-** link:asd[*GetMarkets()*]
-** link:asd[*GetMarket()*]
-** link:asd[*GetTicks()*]
-** link:asd[*GetLatestTick()*]
+** link:./Public-API#GetServerAPIVersion[*GetServerAPIVersion()*]
+** link:./Public-API#GetBTCPrice[*GetBTCPrice()*]
+** link:./Public-API#GetMarketSummaries[*GetMarketSummaries()*]
+** link:./Public-API#GetMarketSummary[*GetMarketSummary()*]
+** link:./Public-API#GetMarkets[*GetMarkets()*]
+** link:./Public-API#GetMarket[*GetMarket()*]
+** link:./Public-API#GetTicks[*GetTicks()*]
+** link:./Public-API#GetLatestTick[*GetLatestTick()*]
 ** link:asd[*Get()*]
 
 * *Private API*
