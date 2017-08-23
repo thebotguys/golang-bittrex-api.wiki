@@ -1,4 +1,4 @@
-= Bittrex v2.0 API Reference (Unofficial)
+= API Reference (Unofficial)
 Alessandro Sanino <saninoale@gmail.com>
 
 This section contains the endpoints from bittrex servers in a schematic way and with examples reported.
