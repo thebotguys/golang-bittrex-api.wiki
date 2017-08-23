@@ -3,6 +3,13 @@ The Bot Guy <thebotguy@usa.com>
 
 This wrapper will allow to connect to Bittrex API (version 2.0)
 
+== Getting the package
+
+[source, bash]
+----
+$ go get github.com/thebotguys/golang-bittrex-api
+----
+
 == Roadmap
 
 . Public API
