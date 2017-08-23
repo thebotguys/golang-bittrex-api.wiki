@@ -1,0 +1,61 @@
+= Public API
+The Bot Guy <thebotguy@usa.com>
+
+This section describes how to use functions which implement *Bittrex Public API*
+[[IsAPIAlive]]
+== IsAPIAlive()
+Checks if Bittrex servers are reachable by the client, returns an error if any encountered during the request.
+[source, go]
+----
+func IsAPIAlive() error
+
+// You can check as follows
+err := bittrex.IsAPIAlive()
+if err != nil {
+    // Something has gone wrong, Servers are not reachable.
+    return // or return err, it depends if you need the error.
+}
+// Servers are reachable
+----
+[[GetServerAPIVersion]]
+== GetServerAPIVersion()
+Returns the version of the API on the Bittrex servers.
+[source, go]
+----
+func GetServerAPIVersion() (string, error)
+
+// You can check as follows
+version, err := bittrex.GetServerAPIVersion()
+if err != nil {
+    // Something has gone wrong, Servers are not reachable.
+    return // or return err, it depends if you need the error.
+}
+fmt.Println("VERSION: ", version)
+----
+
+[[GetBTCPrice]]
+== GetBTCPrice
+Returns current BTC Price as shown from Bittrex API (_which rely on a third-party service_)
+[source, go]
+----
+func GetBTCPrice() (*BTCPrice, error)
+
+// Example
+BTCPrice, err := bittrex.GetServerAPIVersion()
+if err != nil {
+    // Something has gone wrong, Servers are not reachable.
+    return // or return err, it depends if you need the error.
+}
+fmt.Printf("BTC PRICE AT TIMESTAMP %s = %f.2 USD\n", BTCPrice.Timestamp, BTCPrice.USDValue)
+----
+
+====== BTCPrice implementation
+[source, go]
+----
+type BTCPrice struct {
+    USDValue float64
+    Timestamp time.Time
+}
+----
+
+== GetASd
