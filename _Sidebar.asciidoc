@@ -1,20 +1,22 @@
-You can search in detail by clicking on the desired section, choosing from the ones above.
+link:.[*HOME*]
 
-link:.[HOME]
-
-link:./Bittrex-API-Reference-(Unofficial)[Bittrex API Reference (UNOFFICIAL)]
+link:./Bittrex-API-Reference-(Unofficial)[*Bittrex API Reference (UNOFFICIAL)*]
 
 *Public API*
 
-* link:asd[IsAPIAlive()]
-* link:asd[GetServerAPIVersion()]
-* link:asd[GetBTCPrice()]
-* link:asd[GetMarketSummaries()]
-* link:asd[GetMarketSummary()]
-* link:asd[GetMarkets()]
-* link:asd[GetMarket()]
-* link:asd[GetTicks()]
-* link:asd[GetLatestTick()]
-* link:asd[Get()]
-Private API
-Adding Options to your API Calls
+* link:asd[*IsAPIAlive()*]
+* link:asd[*GetServerAPIVersion()*]
+* link:asd[*GetBTCPrice()*]
+* link:asd[*GetMarketSummaries()*]
+* link:asd[*GetMarketSummary()*]
+* link:asd[*GetMarkets()*]
+* link:asd[*GetMarket()*]
+* link:asd[*GetTicks()*]
+* link:asd[*GetLatestTick()*]
+* link:asd[*Get()*]
+
+*Private API*
+
+* link:asd[*GetTODO()*]
+
+link:./Adding-Options-to-API-Calls[*Adding Options to your API Calls*]
