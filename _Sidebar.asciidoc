@@ -1,6 +1,6 @@
 You can search in detail by clicking on the desired section, choosing from the ones above.
 
-* Home
+* link:.[HOME]
 * Bittrex API Reference (Unofficial)
 * Public API
 ** link:asd[IsAPIAlive()]
