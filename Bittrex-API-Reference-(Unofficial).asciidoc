@@ -3,7 +3,7 @@ Alessandro Sanino <saninoale@gmail.com>
 
 This section contains the endpoints from bittrex servers in a schematic way and with examples reported.
 
-Have in mind all endpoints are gathered using Chrome Developer Tools on Bittrex website and can change, since API v2.0 is not officially shipped.
+Have in mind all endpoints are gathered using *Chrome Developer Tools* on _Bittrex Website_ and can change, since API v2.0 is not officially shipped.
 
 == List of endpoints (Draft)
 === Public API
