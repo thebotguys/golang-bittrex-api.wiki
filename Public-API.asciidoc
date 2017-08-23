@@ -63,7 +63,7 @@ type BTCPrice struct {
 Gets the full summaries from all markets.
 [source, go]
 ----
-func GetMarketSummaries() ([]MarketSummary, error)
+func GetMarketSummaries() (MarketSummaries, error)
 
 // Example
 summaries, err := bittrex.GetMarketSummaries()
@@ -96,6 +96,8 @@ type MarketSummary struct {
 	PrevDay        float64 
 	Created        string  
 }
+
+type MarketSummaries []MarketSummary
 ----
 
 [[GetMarketSummary]]
@@ -122,7 +124,7 @@ fmt.Println("SUMMARY: ", summary) // Print summary data, DON'T DO THIS
 Returns the full data of all markets.
 [source, go]
 ----
-func GetMarkets() ([]Market, error)
+func GetMarkets() (Markets, error)
 
 // Example
 markets, err := bittrex.GetMarkets()
@@ -153,4 +155,63 @@ type Market struct {
 	IsSponsored        bool  
 	LogoURL            string
 }
+
+type Markets []Market
+----
+
+[[GetTicks]]
+== GetTicks()
+Gets all candlesticks (ticks) to create a market's candlestick chart.
+[source, go]
+----
+func GetTicks() (Candlesticks, error)
+
+// Example
+candles, err := bittrex.GetTicks()
+if err != nil {
+    // Something has gone wrong, Servers are not reachable.
+    return // or return err, it depends if you need the error.
+}
+for _, candle := range candles {
+    fmt.Println("CANDLE: ", candle) // Print candle data, DON'T DO THIS 
+                                    // until a String() method is implemented
+                                    // for this type from devs.
+}
+----
+
+====== Candle implementation
+[source, go]
+----
+type CandleStick struct {
+	High       float64
+	Open       float64
+	Close      float64
+	Low        float64
+	Volume     float64
+	BaseVolume float64
+	Timestamp  candleTime
+}
+
+type CandleSticks []CandleStick
+
+type candleTime time.Time
+----
+
+[[GetLatestTick]]
+== GetLatestTick()
+Gets latest candlestick (tick) to create a market's candlestick chart.
+[source, go]
+----
+func GetTicks() (Candlesticks, error)
+
+// Example
+candle, err := bittrex.GetLatestTick()
+if err != nil {
+    // Something has gone wrong, Servers are not reachable.
+    return // or return err, it depends if you need the error.
+}
+fmt.Println("CANDLE: ", candle) // Print candle data, DON'T DO THIS 
+                                // until a String() method is implemented
+                                // for this type from devs.
+
 ----
