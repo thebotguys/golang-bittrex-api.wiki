@@ -202,7 +202,7 @@ type candleTime time.Time
 Gets latest candlestick (tick) to create a market's candlestick chart.
 [source, go]
 ----
-func GetTicks() (Candlesticks, error)
+func GetLatestTick() (*Candlestick, error)
 
 // Example
 candle, err := bittrex.GetLatestTick()
@@ -215,3 +215,5 @@ fmt.Println("CANDLE: ", candle) // Print candle data, DON'T DO THIS
                                 // for this type from devs.
 
 ----
+====== Known issues :
+If `GetLatestTick` is called with a `oneMin` interval every minute, it provides two minutes charts. Refer to link:https://github.com/thebotguys/golang-bittrex-api/issues/22[THIS ISSUE] for clarity.
