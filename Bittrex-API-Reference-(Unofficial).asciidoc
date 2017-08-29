@@ -288,7 +288,7 @@ RESPONSE :
 {
     success : true,
     message : "",
-    result : [
+    result : [ // Array of Order objects
         {
             Id : 106193509,
             TimeStamp : "2017-08-29T18:54:42.613",
@@ -298,6 +298,7 @@ RESPONSE :
             FillType : "FILL",
             OrderType : "BUY"
         },
+        ...
         { ... }
     ]
 }
