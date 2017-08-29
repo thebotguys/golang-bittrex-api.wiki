@@ -277,8 +277,8 @@ Gets the history of a specified market.
 |=======
 |URL     | `https://bittrex.com/api/v2.0/pub/market/GetMarketHistory`
 |METHOD  | `GET`
-|PARAMS  | `marketName:string`, `tickInterval:string`, `_:int`
-|EXAMPLE | `GET https://bittrex.com/api/v2.0/pub/market/GetMarketHistory?MarketName=BTC-ETH`
+|PARAMS  | `marketName:string`, `_:int`
+|EXAMPLE | `GET https://bittrex.com/api/v2.0/pub/market/GetMarketHistory?marketName=BTC-ETH&_=1500952359434`
 |COMMENT | Probably `_` is a timestamp.
 |=======
 
