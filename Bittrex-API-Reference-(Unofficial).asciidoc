@@ -1,5 +1,5 @@
 = API Reference (Unofficial)
-Alessandro Sanino <saninoale@gmail.com>
+The Bot Guy <thebotguy@usa.com>
 
 This section contains the endpoints from bittrex servers in a schematic way and with examples reported.
 
@@ -110,8 +110,7 @@ RESPONSE :
         }
     },
     ...
-    { ... }
-    ]
+    { ... }]
 }
 ----
 
@@ -135,7 +134,7 @@ RESPONSE :
 { 
     message : '',
     success : true,
-    result : [ //array
+    result : [ 
     {
         IsVerified : false,
         Market : { // Market object
@@ -168,8 +167,7 @@ RESPONSE :
         }
     },
     ...
-    { ... }
-    ]
+    { ... }]
 }
 ----
 
@@ -227,18 +225,16 @@ RESPONSE :
     message : "",
     result : [ // Array of candle objects.
     {
-        BV: 13.14752793,          // ?????
+        BV: 13.14752793,          // base volume
         C: 0.000121,              // close
         H: 0.00182154,            // high
         L: 0.0001009,             // low
         O: 0.00182154,            // open
         T: "2017-07-16T23:00:00", // timestamp
-        V: 68949.3719684          // 24h volume ??
+        V: 68949.3719684          // 24h volume
     },
     ...
-    { ... }
-    ]
-    
+    { ... }]
 }
 ----
 
@@ -289,18 +285,17 @@ RESPONSE :
     success : true,
     message : "",
     result : [ // Array of Order objects
-        {
-            Id : 106193509,
-            TimeStamp : "2017-08-29T18:54:42.613",
-            Quantity : 0.09456326,
-            Price : 0.08099999,
-            Total : 0.00765962,
-            FillType : "FILL",
-            OrderType : "BUY"
-        },
-        ...
-        { ... }
-    ]
+    {
+        Id : 106193509,
+        TimeStamp : "2017-08-29T18:54:42.613",
+        Quantity : 0.09456326,
+        Price : 0.08099999,
+        Total : 0.00765962,
+        FillType : "FILL",
+        OrderType : "BUY"
+    },
+    ...
+    { ... }]
 }
 ----
 
@@ -324,26 +319,25 @@ RESPONSE :
     success : true,
     message : "",
     result : [ //array of orders
-        {
-            Closed: "2017-07-23T21:01:04.65",
-            Commission: 0.00024937,
-            Condition: "NONE",
-            ConditionTarget: null,
-            Exchange: "BTC-RDD",
-            ImmediateOrCancel: false,
-            IsConditional: false,
-            Limit: 4.8e-7,
-            OrderType: "LIMIT_BUY",
-            OrderUuid: "44e8751c-3df8-4a75-841b-c7c2145b746b",
-            Price: 0.09975,
-            PricePerUnit: 4.8e-7,
-            Quantity: 207812.5,
-            QuantityRemaining: 0,
-            TimeStamp: "2017-07-23T18:17:40.387"
-        },
-        ...
-        { ... }
-    ]
+    {
+        Closed: "2017-07-23T21:01:04.65",
+        Commission: 0.00024937,
+        Condition: "NONE",
+        ConditionTarget: null,
+        Exchange: "BTC-RDD",
+        ImmediateOrCancel: false,
+        IsConditional: false,
+        Limit: 4.8e-7,
+        OrderType: "LIMIT_BUY",
+        OrderUuid: "44e8751c-3df8-4a75-841b-c7c2145b746b",
+        Price: 0.09975,
+        PricePerUnit: 4.8e-7,
+        Quantity: 207812.5,
+        QuantityRemaining: 0,
+        TimeStamp: "2017-07-23T18:17:40.387"
+    },
+    ...
+    { ... }]
 }
 ----
 
