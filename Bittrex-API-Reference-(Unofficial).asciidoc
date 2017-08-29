@@ -272,6 +272,37 @@ RESPONSE :
 }
 ----
 
+==== GetMarketHistory
+Gets the history of a specified market.
+|=======
+|URL     | `https://bittrex.com/api/v2.0/pub/market/GetMarketHistory`
+|METHOD  | `GET`
+|PARAMS  | `marketName:string`, `tickInterval:string`, `_:int`
+|EXAMPLE | `GET https://bittrex.com/api/v2.0/pub/market/GetMarketHistory?MarketName=BTC-ETH`
+|COMMENT | Probably `_` is a timestamp.
+|=======
+
+RESPONSE : 
+[source, javascript]
+----
+{
+    success : true,
+    message : "",
+    result : [
+        {
+            Id : 106193509,
+            TimeStamp : "2017-08-29T18:54:42.613",
+            Quantity : 0.09456326,
+            Price : 0.08099999,
+            Total : 0.00765962,
+            FillType : "FILL",
+            OrderType : "BUY"
+        },
+        { ... }
+    ]
+}
+----
+
 === Private API
 
 ==== GetOrderHistory
