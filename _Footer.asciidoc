@@ -1,3 +1,5 @@
 Golang Bittrex API v2.0.
 
+This wiki has been provided to you by The Bot Guy <thebotguy@usa.com>
+
 Please check out the license (GPLv3) and respect it.
