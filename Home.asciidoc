@@ -16,7 +16,7 @@ if err != nil {
     // Handle error
 }
 // For example
-marketSummaries, err := bittrex.GetMarketSummary("BTC-ETH")
+marketSummary, err := bittrex.GetMarketSummary("BTC-ETH")
 if err != nil {
     fmt.Println("ERROR OCCURRED: ", err)
 }
@@ -33,7 +33,7 @@ if err != nil {
     // Handle error
 }
 // For example
-balances, err := bittrex.GetBalance(auth, "BTC")
+balance, err := bittrex.GetBalance(auth, "BTC")
 if err != nil {
     fmt.Println("ERROR OCCURRED: ", err)
 }
@@ -67,20 +67,3 @@ The API limits are unknown at the moment but there is an important note, came fr
 Due to the Bittrex anti DDoS System (Cloudflare) it's not possible to perform more than one request per second (otherwise it will be cached, resulting in error like the one described in link:https://github.com/thebotguys/golang-bittrex-api/issues/18[`Issue #18`])
 
 I publicly thank link:https://github.com/mastrolinux[*@mastrolinux*], which helped me in the discovery process of this _(let's call it) bug_.
-
-== Roadmap
-
-. Public API
-+ 
-These API are public and do not require API keys to work.
-+
-  .. link:IsAPIAlive[IsAPIAlive]
-  .. link:IsAPIAlive[APIVersion]
-  .. link:IsAPIAlive[GetMarketSummaries]
-  .. link:IsAPIAlive[GetMarketSummary]
-  .. link:IsAPIAlive[GetMarkets]
-  .. link:IsAPIAlive[GetMarket]
-  .. link:IsAPIAlive[GetTicks]
-  .. link:IsAPIAlive[GetLatestTick]
-
-. Private API (*WORK IN PROGRESS*)
