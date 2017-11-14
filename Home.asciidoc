@@ -26,7 +26,7 @@ For *Private API* is almost equally simple, you have to provide an auth struct w
 ----
 auth := bittrex.Auth{
     PublicKey: "YOUR-PUBLIC-KEY",
-    SecretKey: "YOUR-SECRET-KEY",
+    PrivateKey: "YOUR-SECRET-KEY",
 }
 result, err := bittrex.PrivateAPIFuncDesired(auth, parameters)
 if err != nil {
