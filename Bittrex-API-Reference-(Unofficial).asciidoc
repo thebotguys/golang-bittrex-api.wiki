@@ -115,7 +115,40 @@ RESPONSE :
 ----
 
 ==== GetMarket
-Not found up to now...
+Used to get the open and available trading markets at Bittrex along with other meta data.
+
+|=======
+|URL     | `https://bittrex.com/api/v2.0/pub/markets/getMarkets`
+|METHOD  | `GET`
+|PARAMS  | `_:int`
+|EXAMPLE | `GET https://bittrex.com/api/v2.0/pub/markets/getMarkets?_=1500913483670`
+|COMMENT | Probably `_` is a timestamp.
+|=======
+
+RESPONSE :
+[source, javascript]
+----
+{ 
+    message : '',
+    success : true,
+    result : [
+    {
+        MarketCurrency : "LTC",
+        BaseCurrency : "BTC",
+        MarketCurrencyLong : "Litecoin",
+        BaseCurrencyLong : "Bitcoin",
+        MinTradeSize : 0.02784181,
+        MarketName : "BTC-LTC",
+        IsActive : true,
+        Created : "2014-02-13T00:00:00",
+        Notice : null,
+        IsSponsored : null,
+        LogoUrl : "https://bittrexblobstorage.blob.core.windows.net/public/6defbc41-582d-47a6-bb2e-d0fa88663524.png"
+    },
+    ...
+    { ... }]
+}
+----
 
 ==== GetMarketSummaries :
 Gets all the market summaries.
