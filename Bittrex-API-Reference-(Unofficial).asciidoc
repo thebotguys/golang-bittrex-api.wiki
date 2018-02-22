@@ -77,6 +77,39 @@ RESPONSE :
 }
 ----
 
+==== GetCurrencies
+Gets all currencies data.
+
+|=======
+|URL     | `https://bittrex.com/api/v2.0/pub/currencies/GetCurrencies`
+|METHOD  | `GET`
+|PARAMS  | `_:int`
+|EXAMPLE | `GET https://bittrex.com/api/v2.0/pub/currencies/GetCurrencies?_=1500913483670`
+|COMMENT | Probably `_` is a timestamp.
+|=======
+
+RESPONSE :
+[source, javascript]
+----
+{
+    message : '',
+    success : true,
+    result : [ //array
+    { // Market object
+        Currency : "BTC",
+        CurrencyLong : "Bitcoin",
+        MinConfirmation : 2,
+        TxFee : 0.001,
+        IsActive : true,
+        CoinType : "BITCOIN",
+        BaseAddress : "1N52wHoVR79PMDishab2XmRHsbekCdGquK",
+        Notice : null
+    },
+    ...
+    { ... }]
+}
+----
+
 ==== GetMarkets
 Gets all markets data.
 
