@@ -1,1 +1,0 @@
-https://github.com/slazarov/python-bittrex-websocket
